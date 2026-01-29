@@ -5,7 +5,7 @@
 module Job
   def role_info
     "My name is #{@name} and my role is #{@role}."
-  end
+  end 
 end
 
 module College
